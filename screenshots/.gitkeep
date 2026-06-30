@@ -1,0 +1,15 @@
+# Add screenshots here
+
+Place your API screenshots in this folder (e.g. Postman responses) and they will
+show up in the README. Suggested files:
+
+- register.png        - successful user registration
+- login.png           - successful login
+- create_ticket.png   - creating a ticket
+- list_tickets.png    - listing all tickets
+- assign_ticket.png   - assigning a ticket
+- change_status.png   - changing ticket status
+- search_status.png   - searching by status
+
+Then reference them in README.md, for example:
+    ![Create Ticket](screenshots/create_ticket.png)
